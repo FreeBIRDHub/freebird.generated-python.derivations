@@ -1,0 +1,39 @@
+{
+  "schema_version": 2,
+  "smcubes_standard": "2.0",
+  "modules": [
+    {
+      "module_id": "freebird.generated-python.derivations",
+      "version": "v1.3.0",
+      "path": ".",
+      "dependency_types": {
+        "references": [
+          "freebird.configuration.finrep"
+        ],
+        "derived_from": [
+          "freebird.manual-derivations.shared"
+        ]
+      }
+    },
+    {
+      "module_id": "freebird.configuration.finrep",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.configuration.finrep",
+        "branch": "v1.3.0",
+        "commit": "7b55e5d63ac14964b06e3743455549f8d2fe63a0",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.manual-derivations.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.manual-derivations.shared",
+        "branch": "v1.3.0",
+        "commit": "933422d2740e2cf401d4c70d635e9f541ef8a5fe",
+        "path": "."
+      }
+    }
+  ]
+}

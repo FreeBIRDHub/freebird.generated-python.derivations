@@ -1,0 +1,547 @@
+{
+  "module_id": "freebird.generated-python.derivations",
+  "module_type": "generated_python",
+  "dependency_types": {
+    "references": [
+      "freebird.configuration.finrep"
+    ],
+    "derived_from": [
+      "freebird.manual-derivations.shared"
+    ]
+  },
+  "source_repo": "",
+  "source_commit": "",
+  "notes": [
+    "Legacy generated and manually maintained field derivations; explicit migration is still required.",
+    "v1.2.1 (2026-12-23): the copyright and EPL-2.0 licence header comment is removed from 51 Python files; the code is unchanged. The repository is licensed under the Apache License 2.0 (LICENSE)."
+  ],
+  "artefacts": [
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/ASST_PL_INSTRMNT_ASSGNMNT_TRNSFRRD_AMNT_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/ASST_PL_INSTRMNT_ASSGNMNT_TRNSFRRD_AMNT_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "9c219aa45742f9670ab68f30abac04cef42df793bd08a8f7d252ef7ae155c930"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CLLTRL_RL_PRTCTN_VL_TYP_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CLLTRL_RL_PRTCTN_VL_TYP_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "19bc059886f76d9e083cd22a3d6bde6b5aa76181c6f50251bf19be920b876363"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CRDT_FCLTY_DFLT_STTS_DRVD_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CRDT_FCLTY_DFLT_STTS_DRVD_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "7b12ad672c1ca1bd565341f57d582f80141eaca969679d6e665a1ff3645cc527"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CRDT_FCLTY_TM_PST_DU_BND_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CRDT_FCLTY_TM_PST_DU_BND_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "e99720380c10cff8688f007143f4e1f7e9451f818b161d40b754d3d0df13c553"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CRDT_FCLTY_TRNSFR_IMPRMNT_STGS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CRDT_FCLTY_TRNSFR_IMPRMNT_STGS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "1152c2bfcf955478d3a87385b415bf93ff9869c31f2315d43775fa54e453f35f"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CSH_HND_IFRS_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/CSH_HND_IFRS_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "ca853f4fdf505bd35aec34e8e1ed06633de8a48689ea299d3c7dfe3ce6637abe"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/DBT_SCRTY_ISSD_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/DBT_SCRTY_ISSD_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "3124a1271130372002bed0052fdd4c81b700fdf565bfadd05e212b8fa60c8650"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_ACCMLTD_CHNG_NGTV_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_ACCMLTD_CHNG_NGTV_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "b4a4cff12f6d2a13602759af5456eacdbd053eb8de7a400363304e8ad9e14b6c"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_GRSS_CRRYNG_AMNT_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_GRSS_CRRYNG_AMNT_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "adfa3338d498b0ba34b950669ccd1bc6d464f94fced1560464603026efc0e7f7"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_TM_SNC_INTL_RCGNTN_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_TM_SNC_INTL_RCGNTN_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "61b2d415774ca394b4355641f8f1f142ecc168edc86ebb555f455429cc94543d"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "f32d3697500ee20a8cf5d0aa527dd8e24e71b25c3f7104217afce3b29d2563f6"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/EXCHNG_TRDBL_DRVTV_PSTN_RL_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "d065414c2e185c433b6d0ebe5879c6ab02251229450cbb3d931d534172b76f0e"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_ACCMLTD_CVRG_RT_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_ACCMLTD_CVRG_RT_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "224a21ff5cab58f64d6bb176f4b05996d15c635612afceace53eec398405e4ac"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_CLLTRL_ASSGNMNT_CLLTRL_VL_UNCPPD_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_CLLTRL_ASSGNMNT_CLLTRL_VL_UNCPPD_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "fe00cd1a629f923f07ec8f708e861cedff893e9c5dd8928434eccc5cc09c9946"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_CMMRCL_RL_ESTT_LN_INDCTR_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_CMMRCL_RL_ESTT_LN_INDCTR_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "116c9f37f3f5d7b6cdc3b2e3b8950cb09a92837bdccdfe07531262129e54783d"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_ACCMLTD_CHNG_NGTV_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_ACCMLTD_CHNG_NGTV_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "a0afd30979d6c66bbe3ffc8ba2d9426c749eeaeb24372b800801355e8dc303ee"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_ACCMLTD_PRTL_WRTFFS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_ACCMLTD_PRTL_WRTFFS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "bfc00622fe2d35cbe3d07f80553809a86b3ecdf95adbc93e05b909d7a549ba37"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_ACCMLTD_TTL_WRTFFS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_ACCMLTD_TTL_WRTFFS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "17c67f0780ffe8be0cb4dc644effa3cf305b940c91ccd5959c98c49c89b30c65"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_DFLT_STTS_DRVD_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_DFLT_STTS_DRVD_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "e4ed8c14cf6e7cb05aaeca2a5978814365cf5818189fb4ab95801c15074dc892"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_GRSS_CRRYNG_AMNT_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_GRSS_CRRYNG_AMNT_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "838136008cb7a3f7263d833fd0e963178ae265174fe48a5c57f9446dc50aa54f"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_PRTCTN_VL_TYP_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_PRTCTN_VL_TYP_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "b546fdeebac5bac673f99fc5d2ea2dfe14d7d20b0ffd5f21ea9e57d9eb0a850a"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_PRTCTN_VL_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_PRTCTN_VL_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "dd53c6e2e2e68fbbc912b0de2358c5c0d92e4418aceadb2c1dac178681922d96"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_SRC_ENCMBRNC_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_SRC_ENCMBRNC_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "d0a9bcd0bf08b95dc1daffd0d7c0e862173fc38fb64da9a474a51dc5b301e868"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TM_PST_DU_BND_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TM_PST_DU_BND_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "b14ce3186ce40c9ed2457df31823dbcc377d4b853cf87c8d43b27537bffe53a6"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TM_SNC_INTL_RCGNTN_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TM_SNC_INTL_RCGNTN_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "c5b5f1b4ace3f413fde3c751fe8b31c4f28b3a354f207013db74e46e52f8aaa9"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TRNSFR_IMPRMNT_STGS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TRNSFR_IMPRMNT_STGS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "6cce83a0de38898b3f656462d3f6724a3d80cf8c02a3dc1c4489ba287e63a334"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "e13b1ecffad92a5c62497291b388d286b353247c6864a519eb5096fa735270bf"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INSTRMNT_RL_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "c073171281308393153994b3fa377dc10fae38d33e414280129713647c6f703f"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INVSTMNT_PRPRTY_TKN_PSSSSN_ACCMLTD_CHNG_NGTV_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INVSTMNT_PRPRTY_TKN_PSSSSN_ACCMLTD_CHNG_NGTV_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "cd0ab70a6e2e424277817d879c19122394fc1bc3c9009da1c0a5803f2b05111a"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INVSTMNT_PRPRTY_TKN_PSSSSN_TM_SNC_INTL_RCGNTN_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/INVSTMNT_PRPRTY_TKN_PSSSSN_TM_SNC_INTL_RCGNTN_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "4ce776860bb3e28c2cb5018f292b8325bb4b915195604bf6d8691c3a92468cfa"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_CLLTRL_RCVD_ASSGNMNT_CLLTRL_VL_UNCPPD_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_CLLTRL_RCVD_ASSGNMNT_CLLTRL_VL_UNCPPD_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "0227bc2d3f37ac9aa28927f1eeb84aa408943960f392486a9bb0323912895ccc"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_ACCMLTD_CVRG_RT_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_ACCMLTD_CVRG_RT_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "97a8f4f8eba36f54389fa592ef1b09f6c5a37f3ca495503a63e95afb18d9caf7"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_ACCMLTD_PRTL_WRTFFS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_ACCMLTD_PRTL_WRTFFS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "a171b3c6bfcb8b916a12c804259a2514184b898eb1eb3d6866c2c6b3163ec838"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_ACCMLTD_TTL_WRTFFS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_ACCMLTD_TTL_WRTFFS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "14d4644d13f779f1b2ea97c81edae3e90ac3d1c506b0223c5b61e4f1addc05cb"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_DFLT_STTS_DRVD_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_DFLT_STTS_DRVD_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "d5c39486bda1059f8d3a014948ecedf812a2997c6cd164827163c85c21cac6f3"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_GRSS_CRRYNG_AMNT_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_GRSS_CRRYNG_AMNT_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "75b7cd8b365baf8d47d47555093743a4424ec0206b2dbfbca547c2222d3486a5"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_NGAAP_FDCRY_ITM_SRC_ENCMBRNC_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_NGAAP_FDCRY_ITM_SRC_ENCMBRNC_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "ce54412d6830078df30efc2ba357052a9f571912ef56a13ca9f08b919e743e44"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_SRC_ENCMBRNC_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_SRC_ENCMBRNC_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "d8d0aeaf52be7cf0d24950bd3547db3823ce68a940e1328b38847f4e8e1f9057"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TKN_PSSSN_ACCMLTD_CHNG_NGTV_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TKN_PSSSN_ACCMLTD_CHNG_NGTV_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "99f7d6a4efc2e71139371f5ff5d435d7129dffb23bb89777e3e427c57ca045da"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TKN_PSSSN_SRC_ENCMBRNC_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TKN_PSSSN_SRC_ENCMBRNC_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "0df5256ada649ae11c0b13b77352954f4e7b4c6cb9f86440fd26a4ea2d345c71"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TKN_PSSSN_TM_SNC_INTL_RCGNTN_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TKN_PSSSN_TM_SNC_INTL_RCGNTN_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "8d55d71d02373274acde400299d17b063a219cfeee285c1f71a5be9f87870ec3"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TRNSFR_IMPRMNT_STGS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TRNSFR_IMPRMNT_STGS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "6cd23392e94b7761bd483d0ff0311ee82c9a01464e6af475229824d916b8cb6f"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_BLNC_SHT_RCGNSD_SCRTY_PSTN_PRDNTL_PRTFL_ACCNTNG_CLSSFCTN_ASSGNMNT_TYP_FNNCL_ASST_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "ab07c94211b212f963fde1de4ab7d25e3b8d70e969fd1a658ac3bdf7c47117ba"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_CLLTRL_RCVD_ASSGNMNT_CLLTRL_VL_UNCPPD_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_CLLTRL_RCVD_ASSGNMNT_CLLTRL_VL_UNCPPD_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "a0a4c2032e3db85cdf57e548cd6419bacef00f1377d88a8a2de9920fa7b6f54d"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_SHRT_PSTN_ACCNTNG_CLSSFCTN_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_SHRT_PSTN_ACCNTNG_CLSSFCTN_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "55a8d9d0abd9f368eaec6d7c3b1808a1dd3e811df7a72fd366d97e1929966ee8"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/LNG_SHRT_BLNC_SHT_RCGNSD_SCRTY_PSTN_TYP_FNNCL_LBLTY_INSTRMNT_ANNX_V_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "889c1940d3db9cb3a180d3b24ffe3f5cf6ec06f0a50d2e5e010a2751ceb32cff"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/PRTY_OBSRVD_AGNT_INDCTR_ANCRDT_RPRTNG_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/PRTY_OBSRVD_AGNT_INDCTR_ANCRDT_RPRTNG_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "f0f1bbe89a52a78931b7c327f07bf9b1e1074033fffe84657c2f586d0132c995"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/RPRCHS_TRNSCTN_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_ASSGNMNT_PRTCTN_VL_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/RPRCHS_TRNSCTN_NN_BLNC_SHT_RCGNSD_SCRTY_PSTN_ASSGNMNT_PRTCTN_VL_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "3f75db41e9c60465fba081fc1c2a254448bdfb6cdb85e1c94b7eddccaaca066d"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/SCRTY_EXCHNG_TRDBL_DRVTV_TM_PST_DU_BND_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/SCRTY_EXCHNG_TRDBL_DRVTV_TM_PST_DU_BND_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "0a089a8327206feb0c63ca5173cef49b601434238a8087b938d81a4e99818578"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/SYNTHTC_SCRTSTN_AMNT_DRCGNSD_CPTL_PRPS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/SYNTHTC_SCRTSTN_AMNT_DRCGNSD_CPTL_PRPS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "05006cfd98aa206e23ac1d1be536fd432ed7d72f1fe89fc7416def09de086ecc"
+    },
+    {
+      "source_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/TRDTNL_SCRTSTN_AMNT_DRCGNSD_CPTL_PRPS_derived.py",
+      "output_file": "artefacts/derivation_files/generated_from_logical_transformation_rules/TRDTNL_SCRTSTN_AMNT_DRCGNSD_CPTL_PRPS_derived.py",
+      "artefact_type": "generated_python",
+      "semantic_type": "python_transformations",
+      "row_selector": "generated field derivation Python",
+      "rows_expected": 0,
+      "rows_written": 0,
+      "sha256": "e1c4b41c694efe1ed3e9e6c9a66527f914945c4d56f1f3e6a9a9d1fadc45296e"
+    }
+  ],
+  "version": "v1.3.0",
+  "dependency_versions": {
+    "freebird.configuration.finrep": "v1.3.0",
+    "freebird.manual-derivations.shared": "v1.3.0"
+  },
+  "repository_source": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.generated-python.derivations",
+    "branch": "v1.3.0",
+    "path": "."
+  },
+  "extracted_from": {
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.workspace.finrep-all",
+    "branch": "main",
+    "commit": "d4c647d528d5ed63bc58ab8df835f6524355a42e",
+    "path": "modules/freebird.generated-python.derivations"
+  },
+  "artefact_paths": "module"
+}
